@@ -1,0 +1,19 @@
+{
+  "inbounds": [
+    {
+      "port": 8080,
+      "protocol": "shadowsocks",
+      "settings": {
+        "method": "2022-blake3-aes-128-gcm",
+        "password": "aHR0cHM6Ly90Lm1lL3IxaGltX2R4LS0tLS0tLS0tLS0=",
+        "network": "tcp"
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "protocol": "freedom",
+      "settings": {}
+    }
+  ]
+}
